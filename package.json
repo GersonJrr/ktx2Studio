@@ -1,0 +1,41 @@
+{
+  "name": "spine-ktx2-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Professional studio to convert Spine atlas textures to KTX2 while preserving the full Spine project.",
+  "scripts": {
+    "dev": "vite",
+    "server": "node server/index.mjs",
+    "dev:all": "concurrently -n vite,ktx -c cyan,magenta \"vite\" \"node server/index.mjs\"",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b --noEmit"
+  },
+  "dependencies": {
+    "@esotericsoftware/spine-core": "^4.2.70",
+    "@esotericsoftware/spine-pixi-v8": "^4.2.70",
+    "clsx": "^2.1.1",
+    "express": "^4.21.2",
+    "jszip": "^3.10.1",
+    "multer": "^2.0.1",
+    "lucide-react": "^0.468.0",
+    "pixi.js": "^8.6.6",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "spine-webgl-41": "npm:@esotericsoftware/spine-webgl@^4.1.42",
+    "spine-webgl-legacy": "npm:@esotericsoftware/spine-webgl@^4.0.31",
+    "zustand": "^5.0.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/node": "^22.19.21",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}
